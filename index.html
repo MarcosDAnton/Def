@@ -264,6 +264,32 @@
         box-shadow: 0 0 14px rgba(255, 43, 43, 0.9), 0 0 22px rgba(255, 43, 43, 0.7);
       }
     }
+
+    .profile-icon {
+      width: 96px !important;
+      height: 96px !important;
+      flex: 0 0 96px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 2px;
+    }
+
+    @media (min-width: 768px) {
+      .profile-icon {
+        width: 112px !important;
+        height: 112px !important;
+        flex-basis: 112px;
+      }
+    }
+
+    #social-links img,
+    #utility-track img {
+      width: 16px !important;
+      height: 16px !important;
+      flex: 0 0 16px;
+      object-fit: contain;
+      object-position: center;
+    }
   </style>
 </head>
 
@@ -279,7 +305,7 @@
 
     <div
       class="relative overflow-hidden transition-transform duration-300 ease-[cubic-bezier(.22,.68,0,1.2)] hover:-translate-y-1 border border-white/10 bg-white/5 p-4 md:p-6 shadow-[0_0_40px_rgba(0,0,0,0.25)] flex items-center gap-4 md:gap-6 mb-12">
-      <img src="./Perfil.png" alt="Foto de perfil de Def" class="h-16 w-16 md:h-20 md:w-20 shrink-0 object-cover border border-[#ff2b2b]/50 shadow-[0_0_18px_rgba(255,43,43,0.18)]" />
+      <img src="./Perfil.png" alt="Foto de perfil de Def" class="profile-icon shrink-0 border border-[#ff2b2b]/50 shadow-[0_0_18px_rgba(255,43,43,0.18)]" />
       <div class="min-w-0 text-left">
         <p class="font-mono text-sm uppercase tracking-[0.36em] text-white/40 mb-3">Sobre Defesas Cibernéticas</p>
         <p class="font-mono text-sm text-white/70 leading-relaxed">
